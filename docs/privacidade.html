@@ -27,7 +27,7 @@
 <main>
   <div class="top"><img src="icon.png" alt=""><a href="index.html">AI Assistant</a></div>
   <h1>Política de Privacidade</h1>
-  <p class="muted">Última atualização: 19 de dezembro de 2026</p>
+  <p class="muted">Última atualização: 20 de dezembro de 2026</p>
 
   <p>O AI Assistant é um aplicativo para Windows (com um app satélite opcional para Android) desenvolvido por Caio Freitas. Esta política explica quais dados o app acessa, como usa, onde guarda e com quem compartilha, em especial os dados das contas Google e Microsoft que você decidir conectar.</p>
 
@@ -78,6 +78,7 @@
     <li><strong>Envia um trecho à IA:</strong> de cada mensagem nova, não lida e de outra pessoa, vão para o provedor de IA configurado o remetente, o assunto, até 800 caracteres do texto e um código de identificação, que pode conter um número de telefone (WhatsApp) ou o seu endereço do Gmail. Com o Ollama, vão para o endereço configurado (este PC ou outro da sua rede). Os grupos só entram se você os incluir.</li>
     <li><strong>Guarda no computador:</strong> em <code>messages.sqlite3</code>, o texto por 30 dias (a limpeza roda com o app aberto) e, depois, remetente, assunto, nome da conversa e marcação. O WhatsApp tem ainda uma segunda cópia, <code>whatsapp_eventos.jsonl</code>, com o texto das mensagens recentes, inclusive as suas e as de grupos não incluídos, limitada por quantidade e não por prazo.</li>
   </ul>
+  <p><strong>Mensagens agendadas:</strong> quando você confirma um agendamento de mensagem de texto no WhatsApp, o contato, o texto e o horário ficam guardados no seu próprio servidor (no modo Tudo em um, o próprio PC), no arquivo <code>scheduled_messages.sqlite3</code>, e a mensagem sai pelo seu WhatsApp na hora marcada. O texto é apagado desse arquivo 30 dias depois do fim (envio, cancelamento, falha ou prazo perdido); a limpeza roda com o app aberto. Contato e horário continuam no registro. O pedido falado na voz em tempo real vai ao provedor de IA, como qualquer conversa, e o pedido pode ficar no histórico de conversas, que segue as regras dele.</p>
   <p>Não há uma opção para desligar só a leitura automática ou só a triagem. Para parar:</p>
   <ul>
     <li><strong>WhatsApp:</strong> no celular, em “Aparelhos conectados”, desconecte o aparelho da assistente.</li>
